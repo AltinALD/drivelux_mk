@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="DriveLux – Luxury car rental in Skopje, North Macedonia. Premium cars, exceptional service. Drive your dreams today!">
+  <title>DriveLux | Luxury Rent a Car Skopje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <svg class="logo__icon" viewBox="0 0 48 24" fill="currentColor" aria-hidden="true">
+          <path d="M4 14c0-4 3-7 7-7h26c3 0 5 2 5 5v2H4v0zm2 4h36c-1 2-3 3-5 3H11c-2 0-4-1-5-3z"/>
+        </svg>
+        <span class="logo__text">drivelux<span class="logo__dot">.</span></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#fleet" class="nav__link">Fleet</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#features" class="nav__link">Why Us</a>
+        <a href="#booking" class="nav__link">Book Now</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+38972223711" class="header__phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.25 1.01l-2.2 2.22z"/></svg>
+          072 223 711
+        </a>
+        <a href="https://wa.me/38972223711" class="btn btn--whatsapp btn--sm btn--icon-mobile" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span class="btn__label">WhatsApp</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Carousel -->
+  <section class="hero" id="hero">
+    <div class="hero__carousel" id="heroCarousel">
+      <div class="hero__slide active">
+        <img src="images/h2.png" alt="BMW luxury sedan on the coast" loading="eager">
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__slide">
+        <img src="images/h3.png" alt="Mercedes S-Class for weddings and events" loading="lazy">
+        <div class="hero__overlay"></div>
+      </div>
+    </div>
+
+    <div class="hero__content container">
+      <span class="hero__badge">Premium Cars · Exceptional Service</span>
+      <h1 class="hero__title">Drive Your Dreams Today</h1>
+      <p class="hero__subtitle">Luxury rent a car in Skopje. We make luxury affordable.</p>
+      <div class="hero__cta">
+        <a href="#booking" class="btn btn--gold btn--lg">Book Now</a>
+        <a href="https://wa.me/38972223711?text=Hello!%20I%20would%20like%20to%20rent%20a%20luxury%20car." class="btn btn--outline btn--lg" target="_blank" rel="noopener">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="hero__dots" id="heroDots">
+      <button class="hero__dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="hero__dot" data-slide="1" aria-label="Slide 2"></button>
+    </div>
+
+    <button class="hero__arrow hero__arrow--prev" id="heroPrev" aria-label="Previous slide">&#8249;</button>
+    <button class="hero__arrow hero__arrow--next" id="heroNext" aria-label="Next slide">&#8250;</button>
+  </section>
+
+  <!-- Features Strip -->
+  <section class="features-strip">
+    <div class="container features-strip__grid">
+      <div class="features-strip__item">
+        <span class="features-strip__icon">&#9733;</span>
+        <span>Premium Fleet</span>
+      </div>
+      <div class="features-strip__item">
+        <span class="features-strip__icon">&#128197;</span>
+        <span>Flexible Booking</span>
+      </div>
+      <div class="features-strip__item">
+        <span class="features-strip__icon">&#9992;</span>
+        <span>Airport Pickup</span>
+      </div>
+      <div class="features-strip__item">
+        <span class="features-strip__icon">&#128222;</span>
+        <span>24/7 Support</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fleet -->
+  <section class="section fleet" id="fleet">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Our Collection</span>
+        <h2 class="section__title">Meet the Fleet</h2>
+        <p class="section__desc">Handpicked luxury vehicles for every occasion — from business travel to weddings.</p>
+      </div>
+
+      <div class="fleet__grid">
+        <article class="fleet-card">
+          <div class="fleet-card__image">
+            <img src="images/mercedes-s-class.jpg" alt="Mercedes-Benz S-Class" loading="lazy">
+            <span class="fleet-card__badge">Flagship</span>
+          </div>
+          <div class="fleet-card__body">
+            <h3 class="fleet-card__name">Mercedes-Benz S-Class</h3>
+            <p class="fleet-card__specs">Executive Sedan · Automatic · Leather Interior</p>
+            <div class="fleet-card__footer">
+              <span class="fleet-card__price">From <strong>€120</strong>/day</span>
+              <button class="btn btn--gold btn--sm book-car" data-car="Mercedes-Benz S-Class">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fleet-card">
+          <div class="fleet-card__image">
+            <img src="images/bmw-7-series.jpg" alt="BMW 7 Series" loading="lazy">
+            <span class="fleet-card__badge">Popular</span>
+          </div>
+          <div class="fleet-card__body">
+            <h3 class="fleet-card__name">BMW 7 Series</h3>
+            <p class="fleet-card__specs">Luxury Sedan · Automatic · Panoramic Roof</p>
+            <div class="fleet-card__footer">
+              <span class="fleet-card__price">From <strong>€110</strong>/day</span>
+              <button class="btn btn--gold btn--sm book-car" data-car="BMW 7 Series">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fleet-card">
+          <div class="fleet-card__image">
+            <img src="images/range-rover.jpg" alt="Range Rover Sport" loading="lazy">
+            <span class="fleet-card__badge">SUV</span>
+          </div>
+          <div class="fleet-card__body">
+            <h3 class="fleet-card__name">Range Rover Sport</h3>
+            <p class="fleet-card__specs">Luxury SUV · 4WD · Premium Sound</p>
+            <div class="fleet-card__footer">
+              <span class="fleet-card__price">From <strong>€130</strong>/day</span>
+              <button class="btn btn--gold btn--sm book-car" data-car="Range Rover Sport">Book</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section__header section__header--light">
+        <span class="section__label">What We Offer</span>
+        <h2 class="section__title">Tailored Experiences</h2>
+        <p class="section__desc">For moments that deserve perfection.</p>
+      </div>
+
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">&#128141;</div>
+          <h3>Weddings</h3>
+          <p>Elegant bridal cars with white ribbon decoration for your perfect day.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">&#127775;</div>
+          <h3>Lifestyle</h3>
+          <p>Arrive in style for business meetings, events, and special occasions.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">&#127891;</div>
+          <h3>Prom & Events</h3>
+          <p>Make an unforgettable entrance at prom, graduations, and galas.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">&#128176;</div>
+          <h3>Special Offers</h3>
+          <p>Exclusive deals on extended rentals and seasonal packages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Why DriveLux</span>
+        <h2 class="section__title">The DriveLux Difference</h2>
+      </div>
+
+      <div class="features__grid">
+        <div class="feature-card">
+          <div class="feature-card__num">01</div>
+          <h3>Premium Cars</h3>
+          <p>Meticulously maintained luxury vehicles from the world's finest brands.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__num">02</div>
+          <h3>Easy Reservation</h3>
+          <p>Book in minutes via WhatsApp, phone, or our online form.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__num">03</div>
+          <h3>Best Value</h3>
+          <p>Luxury experiences at competitive prices — we make luxury affordable.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__num">04</div>
+          <h3>Airport Pickup</h3>
+          <p>Seamless delivery and pickup at Skopje International Airport.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="section booking" id="booking">
+    <div class="container booking__inner">
+      <div class="booking__info">
+        <span class="section__label">Reserve Your Ride</span>
+        <h2 class="section__title">Book Your Luxury Car</h2>
+        <p class="booking__desc">Fill in the details below and we'll confirm your reservation via WhatsApp within minutes.</p>
+        <div class="booking__contact">
+          <a href="tel:+38972223711" class="booking__contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.25 1.01l-2.2 2.22z"/></svg>
+            072 223 711
+          </a>
+          <a href="https://wa.me/38972223711" class="booking__contact-item" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+
+      <form class="booking__form" id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone *</label>
+            <input type="tel" id="phone" name="phone" placeholder="07X XXX XXX" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="pickupDate">Pickup Date *</label>
+            <input type="date" id="pickupDate" name="pickupDate" required>
+          </div>
+          <div class="form-group">
+            <label for="returnDate">Return Date *</label>
+            <input type="date" id="returnDate" name="returnDate" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="carType">Vehicle *</label>
+            <select id="carType" name="carType" required>
+              <option value="">Select a car</option>
+              <option value="Mercedes-Benz S-Class">Mercedes-Benz S-Class</option>
+              <option value="BMW 7 Series">BMW 7 Series</option>
+              <option value="Range Rover Sport">Range Rover Sport</option>
+              <option value="Other / Not Sure">Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pickupLocation">Pickup Location *</label>
+            <select id="pickupLocation" name="pickupLocation" required>
+              <option value="">Select location</option>
+              <option value="Skopje Airport">Skopje Airport</option>
+              <option value="Skopje City Center">Skopje City Center</option>
+              <option value="Hotel Delivery">Hotel Delivery</option>
+              <option value="Custom Address">Custom Address</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label for="notes">Special Requests</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Wedding decoration, child seat, etc."></textarea>
+        </div>
+        <button type="submit" class="btn btn--gold btn--block btn--lg btn--submit">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span class="btn__label-full">Send Booking via WhatsApp</span>
+          <span class="btn__label-short">Book via WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--footer">
+          <span class="logo__text">drivelux<span class="logo__dot">.</span></span>
+        </a>
+        <p class="footer__tagline">Luxury Rent a Car Skopje</p>
+        <p class="footer__slogan">Drive your dreams today!</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <a href="#fleet">Fleet</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Book Now</a>
+      </div>
+
+      <div class="footer__contact">
+        <h4>Contact</h4>
+        <a href="tel:+38972223711">072 223 711</a>
+        <a href="https://wa.me/38972223711" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/drivelux_mk" target="_blank" rel="noopener">@drivelux_mk</a>
+        <p>Skopje, North Macedonia</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 DriveLux. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/38972223711?text=Hello!%20I%20would%20like%20to%20rent%20a%20luxury%20car." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
